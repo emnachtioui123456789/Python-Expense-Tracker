@@ -11,12 +11,20 @@ def add_expense():
     print("Depense ajoutee !")
 
 def show_expenses():
-    # Travail de l'etudiant B
-    pass
+    if len(expenses) == 0:
+        print("No expenses recorded.")
+    else:
+        for i, expense in enumerate(expenses, 1):
+            print(i, expense["description"], expense["amount"])
+
 
 def show_total():
-    # Travail de l'etudiant B
-    pass
+    total = 0
+    for expense in expenses:
+        total += expense["amount"]
+
+    print("Total:", total)
+
 
 def main():
     while True:
@@ -41,4 +49,13 @@ def main():
             print("Choix invalide.")
 
 if __name__ == "__main__":
-    main()
+    main() 
+
+
+
+
+
+
+
+
+
